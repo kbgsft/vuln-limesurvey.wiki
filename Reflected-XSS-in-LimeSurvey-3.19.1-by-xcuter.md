@@ -11,10 +11,10 @@ A Reflected-XSS vulnerability has been descoverd in LimeSurvey by xcuter
 * Response html SourceCode
 [![](https://github.com/kbgsft/vuln-limesurvey/blob/master/2.ResponseSourceCode.png)](https://github.com/kbgsft/vuln-limesurvey/blob/master/2.ResponseSourceCode.png?raw=true)
 
-* VulnerabileCode PHP Code
+* Vulnerabile PHP Code
 [![](https://github.com/kbgsft/vuln-limesurvey/blob/master/3.vulnerabileCode.png)](https://github.com/kbgsft/vuln-limesurvey/blob/master/3.vulnerabileCode.png?raw=true)
 
-    Do you see _**{$tolang}**_ in line 6?
+    _**{$tolang}**_ in line 6 is...
 
 ### 4. Discoverer
 - Kang Bong Goo( xcuter ) in NBP( NAVER BUSINESS PLATFORM )
