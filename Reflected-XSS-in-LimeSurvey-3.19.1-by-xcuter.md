@@ -16,7 +16,14 @@ A Reflected-XSS vulnerability has been descoverd in LimeSurvey by xcuter
 
     _**{$tolang}**_ in line 6 is vulnerable.
 
-### 4. Discoverer
+### 4. How to find this vulnerability?
+The "Web Security Checker" automatically diagnoses vulnerabilities in Web services.
+It can diagnose the following vulnerabilities : SQL Injection, XSS, LFI, RFI, SSRF, File Upload, File Download, XXE, Command Injection, File management, Direcroty Listing, Source Code Disclosure, URL Redirection, Insecure SSL/TLS, Mixed Content, Specific Vulnerabilities(CVE-2014-6271 ShellShock, etc.)
+
+> https://www.ncloud.com/product/security/webSecurityChecker
+
+
+### 5. Discoverer
 - Kang Bong Goo( xcuter ) in NBP( NAVER BUSINESS PLATFORM )
 - Security Engineer
 - Service : https://www.ncloud.com, https://www.naver.com
